@@ -10,10 +10,19 @@ export default function Header() {
   const [active, setActive] = useState<string>("");
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const sentinel = document.createElement("div");
+    sentinel.style.cssText =
+      "position:absolute;top:0;left:0;height:8px;width:1px;pointer-events:none;";
+    document.body.appendChild(sentinel);
+    const observer = new IntersectionObserver(
+      ([entry]) => setScrolled(!entry.isIntersecting),
+      { threshold: 0 }
+    );
+    observer.observe(sentinel);
+    return () => {
+      observer.disconnect();
+      sentinel.remove();
+    };
   }, []);
 
   useEffect(() => {
@@ -75,7 +84,7 @@ export default function Header() {
         <div className="flex items-center gap-2">
           <a
             href="#contact"
-            className="hidden rounded-lg bg-accent px-4 py-2 text-sm font-medium text-bg transition-all hover:bg-accent-soft hover:shadow-glow sm:inline-flex"
+            className="hidden rounded-lg bg-accent px-4 py-2 text-sm font-medium text-bg transition-all hover:bg-accent-soft hover:shadow-glow active:scale-[0.98] sm:inline-flex"
           >
             Обсудить проект
           </a>

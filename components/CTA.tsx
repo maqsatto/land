@@ -31,20 +31,22 @@ export default function CTA() {
                   href={href}
                   target={key === "email" ? undefined : "_blank"}
                   rel="noopener noreferrer"
-                  className="group flex items-center justify-center gap-2 rounded-xl border border-line bg-bg-soft/60 px-3 py-3 text-sm font-medium text-ink transition-all hover:border-accent/40 hover:bg-accent/10 hover:text-accent-soft"
+                  className="group flex items-center justify-center gap-2 rounded-xl border border-line bg-bg-soft/60 px-3 py-3 text-sm font-medium text-ink transition-all hover:border-accent/40 hover:bg-accent/10 hover:text-accent-soft active:scale-[0.98]"
                 >
                   <Icon className="h-4 w-4" />
                   {label}
-                </a>
-              ))}
-            </div>
+              </a>
+            ))}
+          </div>
 
-            <a
-              href="#top"
-              className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-accent transition-colors hover:text-accent-soft"
-            >
-              Подняться наверх <ArrowIcon className="h-4 w-4" />
-            </a>
+          <p className="mt-6 text-sm text-ink-muted">{site.payment.text}</p>
+
+          <a
+            href="#top"
+            className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-accent transition-colors hover:text-accent-soft"
+          >
+            Подняться наверх <ArrowIcon className="h-4 w-4" />
+          </a>
           </div>
         </div>
 

@@ -9,11 +9,11 @@ const config = {
     extend: {
       colors: {
         bg: {
-          DEFAULT: "#0a0f0c",
-          soft: "#0e1611",
-          card: "#101b14",
+          DEFAULT: "#101714",
+          soft: "#16221b",
+          card: "#1a2a20",
         },
-        line: "rgba(74, 222, 128, 0.12)",
+        line: "rgba(74, 222, 128, 0.14)",
         accent: {
           DEFAULT: "#22c55e",
           soft: "#4ade80",
@@ -58,11 +58,16 @@ const config = {
           "0%,100%": { transform: "translateY(0)" },
           "50%": { transform: "translateY(-8px)" },
         },
+        marquee: {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
       },
       animation: {
         "fade-up": "fade-up 0.6s ease-out forwards",
         "fade-in": "fade-in 0.6s ease-out forwards",
         float: "float 6s ease-in-out infinite",
+        marquee: "marquee 28s linear infinite",
       },
     },
   },

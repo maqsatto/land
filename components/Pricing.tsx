@@ -47,7 +47,7 @@ export default function Pricing() {
 
               <a
                 href="#contact"
-                className={`mt-6 inline-flex items-center justify-center rounded-xl px-4 py-2.5 text-sm font-medium transition-all ${
+                className={`mt-6 inline-flex items-center justify-center rounded-xl px-4 py-2.5 text-sm font-medium transition-all active:scale-[0.98] ${
                   plan.highlight
                     ? "bg-accent text-bg hover:bg-accent-soft hover:shadow-glow"
                     : "border border-line text-ink hover:bg-accent/10"
@@ -62,6 +62,23 @@ export default function Pricing() {
         <p className="reveal mt-8 rounded-2xl border border-accent/30 bg-accent/[0.06] p-5 text-sm leading-relaxed text-ink">
           {p.note}
         </p>
+
+        <div className="reveal mt-4 rounded-2xl border border-accent/30 bg-accent/[0.06] p-5">
+          <p className="text-sm font-semibold text-ink">
+            {p.guarantee.badge}
+          </p>
+          <ul className="mt-3 grid gap-2 sm:grid-cols-3">
+            {p.guarantee.items.map((g) => (
+              <li
+                key={g}
+                className="flex items-start gap-2 text-sm leading-snug text-ink-muted"
+              >
+                <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+                <span>{g}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

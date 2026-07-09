@@ -18,7 +18,7 @@ export default function TechStack() {
               key={group.label}
               className="reveal rounded-2xl border border-line bg-bg-card/60 p-6 transition-colors hover:border-accent/40"
             >
-              <h3 className="text-sm font-semibold uppercase tracking-wider text-accent-soft">
+              <h3 className="text-sm font-semibold text-accent-soft">
                 {group.label}
               </h3>
               <div className="mt-3 flex flex-wrap gap-2">

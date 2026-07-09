@@ -1,4 +1,4 @@
-# Maqsat Builds — Landing
+# MakuBuild — Landing
 
 Продающий лендинг-портфолио для привлечения заказов на разработку: сайты,
 Telegram-боты, MVP, мини-CRM, админки и автоматизации.
@@ -6,6 +6,7 @@ Telegram-боты, MVP, мини-CRM, админки и автоматизаци
 Стек: **Next.js 14 (App Router) + TypeScript + Tailwind CSS**.
 Без тяжёлых зависимостей — анимации на чистом CSS + лёгкий IntersectionObserver.
 Тёмная premium-tech тема с изумрудно-зелёными акцентами, glassmorphism-карточки,
+асимметричный hero с живым превью бот-потока, marquee-стрип,
 полностью адаптивная вёрстка, встроенный SEO/Open Graph.
 
 ## Быстрый старт
@@ -25,7 +26,7 @@ app/
   page.tsx        сборка секций
   globals.css     токены темы, glass, reveal-анимации
 components/
-  Header.tsx Hero.tsx Problems.tsx Services.tsx Cases.tsx
+  Header.tsx Hero.tsx HeroVisual.tsx Marquee.tsx Problems.tsx Services.tsx Cases.tsx
   Process.tsx Pricing.tsx TechStack.tsx FAQ.tsx CTA.tsx Footer.tsx
   Icons.tsx       inline SVG (без зависимостей)
   Reveal.tsx      scroll-reveal обёртка

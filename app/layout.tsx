@@ -1,19 +1,14 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { GeistSans } from "geist/font/sans";
+import { GeistMono } from "geist/font/mono";
 import Reveal from "@/components/Reveal";
-
-const inter = Inter({
-  subsets: ["latin", "cyrillic"],
-  display: "swap",
-  variable: "--font-sans",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://maqsat.builds.example"),
   title: {
-    default: "Maqsat Builds — сайты, боты, MVP и автоматизации",
-    template: "%s — Maqsat Builds",
+    default: "MakuBuild — сайты, боты, MVP и автоматизации",
+    template: "%s — MakuBuild",
   },
   description:
     "Разработка лендингов, Telegram-ботов, MVP, мини-CRM, админок и автоматизаций для бизнеса и стартап-идей.",
@@ -26,26 +21,26 @@ export const metadata: Metadata = {
     "админка",
     "AI инструменты",
   ],
-  authors: [{ name: "Maqsat Builds" }],
+  authors: [{ name: "MakuBuild" }],
   openGraph: {
     type: "website",
     locale: "ru_RU",
     url: "https://maqsat.builds.example",
-    siteName: "Maqsat Builds",
-    title: "Maqsat Builds — сайты, боты, MVP и автоматизации",
+    siteName: "MakuBuild",
+    title: "MakuBuild — сайты, боты, MVP и автоматизации",
     description:
       "Разработка лендингов, Telegram-ботов, MVP, мини-CRM, админок и автоматизаций для бизнеса и стартап-идей.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maqsat Builds — сайты, боты, MVP и автоматизации",
+    title: "MakuBuild — сайты, боты, MVP и автоматизации",
     description:
       "Разработка лендингов, Telegram-ботов, MVP, мини-CRM, админок и автоматизаций для бизнеса и стартап-идей.",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0a0f0c",
+  themeColor: "#101714",
   width: "device-width",
   initialScale: 1,
 };
@@ -56,7 +51,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ru" className={inter.variable}>
+    <html lang="ru" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <head>
         <link
           rel="icon"
