@@ -9,19 +9,19 @@ const config = {
     extend: {
       colors: {
         bg: {
-          DEFAULT: "#101714",
-          soft: "#16221b",
-          card: "#1a2a20",
+          DEFAULT: "#0B0B10",
+          soft: "#131318",
+          card: "#1A1A22",
         },
-        line: "rgba(74, 222, 128, 0.14)",
+        line: "rgba(59, 130, 246, 0.15)",
         accent: {
-          DEFAULT: "#22c55e",
-          soft: "#4ade80",
-          deep: "#16a34a",
+          DEFAULT: "#3B82F6",
+          soft: "#60A5FA",
+          deep: "#2563EB",
         },
         ink: {
-          DEFAULT: "#e8f5ec",
-          muted: "#9fb4a6",
+          DEFAULT: "#F1F5F9",
+          muted: "#94A3B8",
         },
       },
       fontFamily: {
@@ -38,12 +38,12 @@ const config = {
         ],
       },
       boxShadow: {
-        glow: "0 0 0 1px rgba(34,197,94,0.15), 0 20px 50px -20px rgba(34,197,94,0.25)",
+        glow: "0 0 0 1px rgba(59,130,246,0.2), 0 20px 50px -20px rgba(59,130,246,0.3)",
         card: "0 10px 30px -15px rgba(0,0,0,0.6)",
       },
       backgroundImage: {
         "grid-faint":
-          "linear-gradient(to right, rgba(74,222,128,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(74,222,128,0.05) 1px, transparent 1px)",
+          "linear-gradient(to right, rgba(59,130,246,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(59,130,246,0.05) 1px, transparent 1px)",
       },
       keyframes: {
         "fade-up": {
