@@ -6,12 +6,13 @@ export default function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden pt-32 pb-20 sm:pt-40 sm:pb-28"
+      className="relative flex min-h-dvh flex-col justify-center overflow-hidden pt-28 pb-20 sm:pt-32 sm:pb-28"
     >
-      <div className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-32 left-1/2 h-[480px] w-[680px] -translate-x-1/2 rounded-full bg-accent/20 blur-[120px]" />
-        <div className="absolute inset-0 bg-grid-faint [background-size:42px_42px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
-      </div>
+        <div className="pointer-events-none absolute inset-0 -z-10">
+          <div className="absolute -top-40 left-1/2 h-[520px] w-[760px] -translate-x-1/2 rounded-full bg-accent/20 blur-[130px]" />
+          <div className="absolute bottom-0 right-0 h-[360px] w-[360px] rounded-full bg-accent-deep/10 blur-[120px]" />
+          <div className="absolute inset-0 bg-grid-faint [background-size:42px_42px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
+        </div>
 
       <div className="container-page flex flex-col items-center text-center">
         <a

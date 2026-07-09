@@ -12,7 +12,7 @@ export default function Problems() {
           <p className="mt-3 text-ink-muted">{p.subtitle}</p>
         </div>
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
           {p.items.map((item) => (
             <div
               key={item.title}

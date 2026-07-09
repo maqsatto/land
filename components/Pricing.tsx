@@ -13,7 +13,7 @@ export default function Pricing() {
           <p className="mt-3 text-ink-muted">{p.subtitle}</p>
         </div>
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
           {p.plans.map((plan) => (
             <div
               key={plan.name}
@@ -29,7 +29,7 @@ export default function Pricing() {
                 </span>
               )}
               <h3 className="text-base font-semibold text-ink">{plan.name}</h3>
-              <p className="mt-2 text-2xl font-bold text-gradient">
+              <p className="tabular mt-2 text-2xl font-bold text-gradient">
                 {plan.price}
               </p>
               <p className="mt-2 text-sm leading-relaxed text-ink-muted">

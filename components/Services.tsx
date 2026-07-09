@@ -13,7 +13,7 @@ export default function Services() {
           <p className="mt-3 text-ink-muted">{s.subtitle}</p>
         </div>
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
           {s.items.map((item) => {
             const Icon = serviceIcons[item.icon];
             return (

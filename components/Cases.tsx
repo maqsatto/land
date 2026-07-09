@@ -13,7 +13,7 @@ export default function Cases() {
           <p className="mt-3 text-ink-muted">{c.subtitle}</p>
         </div>
 
-        <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3" data-stagger>
           {c.items.map((item) => (
             <article
               key={item.name}
